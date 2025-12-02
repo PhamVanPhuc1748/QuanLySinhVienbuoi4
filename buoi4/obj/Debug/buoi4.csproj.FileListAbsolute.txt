@@ -1,0 +1,13 @@
+E:\code\taplamC#\buoi4\buoi4\bin\Debug\buoi4.exe.config
+E:\code\taplamC#\buoi4\buoi4\bin\Debug\buoi4.exe
+E:\code\taplamC#\buoi4\buoi4\bin\Debug\buoi4.pdb
+E:\code\taplamC#\buoi4\buoi4\obj\Debug\buoi4.csproj.AssemblyReference.cache
+E:\code\taplamC#\buoi4\buoi4\obj\Debug\buoi4.chaomungcs.resources
+E:\code\taplamC#\buoi4\buoi4\obj\Debug\buoi4.Form1.resources
+E:\code\taplamC#\buoi4\buoi4\obj\Debug\buoi4.Properties.Resources.resources
+E:\code\taplamC#\buoi4\buoi4\obj\Debug\buoi4.csproj.GenerateResource.cache
+E:\code\taplamC#\buoi4\buoi4\obj\Debug\buoi4.csproj.CoreCompileInputs.cache
+E:\code\taplamC#\buoi4\buoi4\obj\Debug\buoi4.exe
+E:\code\taplamC#\buoi4\buoi4\obj\Debug\buoi4.pdb
+E:\code\taplamC#\buoi4\buoi4\obj\Debug\buoi4.exe.config
+E:\code\taplamC#\buoi4\buoi4\obj\Debug\buoi4.quanlysinhvien.resources
